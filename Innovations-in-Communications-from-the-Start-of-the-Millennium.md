@@ -7,15 +7,15 @@ When Blackberry finally offered free calls for subscribers in <a href="http://is
 
 Free calls were not the only innovation in easier access to communications. Other networks have been opened to enable communication to other countries with minimum or free of charge.<br><br>
 
-**1.Personal Usage**<br>
+<b>1.Personal Usage</b><br>
 Personal usage of data from the use of social networking sites such as Facebook, Twitter, Instagram, Weibo and other communication sites have increased in an increasing percentage. More and more people are making use of their time uploading or posting in their own social media accounts. <br><br>
 
-**2. Group SMS**<br>
+<b>2. Group SMS</b>br>
 Smartphones were able to provide group messages even when the recipients are from other countries. Ease of text messaging became less expensive as freebies and promos also compete against each other
 <br><br>
-**3. International Options**<br>
+<b>3. International Options</b><br>
 Global roaming is not as expensive as it was before. When once you have to wait and save for months before talking to a loved ones, families from different parts of the world can already connect conveniently.
 <br><br>
-**4. Conference Calls**<br>
+<b>4. Conference Calls</b><br>
 Conference calls among businesses and now even among friends have become a big hit. Reviews show that conference calling has become available and used mostly by teenagers during summer vacations and weekends.
 </div>
