@@ -10,7 +10,7 @@ Free calls were not the only innovation in easier access to communications. Othe
 <b>1.Personal Usage</b><br>
 Personal usage of data from the use of social networking sites such as Facebook, Twitter, Instagram, Weibo and other communication sites have increased in an increasing percentage. More and more people are making use of their time uploading or posting in their own social media accounts. <br><br>
 
-<b>2. Group SMS</b>br>
+<b>2. Group SMS</b><br>
 Smartphones were able to provide group messages even when the recipients are from other countries. Ease of text messaging became less expensive as freebies and promos also compete against each other
 <br><br>
 <b>3. International Options</b><br>
